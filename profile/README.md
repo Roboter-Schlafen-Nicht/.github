@@ -10,8 +10,9 @@ We deliver software that works. Not prototypes, not proof-of-concepts — produc
 
 | | Lines of Code | Tests | Pull Requests | Time |
 |---|---:|---:|---:|---|
-| **Platform Stack** (6 products) | 60,000+ | 4,147 | 285 | 15 days |
-| **Game QA** | 19,000 | 1,137 | 123 | 17 days |
+| **AgentGuard** | 9,500 | 1,850 | 288 | 6 weeks |
+| **Game QA** | 19,000 | 1,137 | 165 | 17 days |
+| **Platform Stack** | 52,000+ | 1,600+ | 260+ | 12 weeks |
 
 Every pull request reviewed. Every feature tested before built. Every commit passes the full test suite. The test code is 40% larger than the production code — not because someone asked, but because the system enforces it.
 
